@@ -1,0 +1,16 @@
+{
+  "name": "smartfarm-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartFarm Crop IoT Dashboard backend - Express API + SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
