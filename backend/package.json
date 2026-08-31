@@ -7,7 +7,8 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "test": "node --test"
+    "test:sensor": "node test-sensor.js",
+    "test:api": "node test-api.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
