@@ -54,6 +54,7 @@ function findStructuralErrors(data) {
 	if (!Array.isArray(data)) {
 		return ["Top-level value is not an array"];
 	}
+
 	if (data.length !== 20) {
 		errors.push(`Expected exactly 20 readings, found ${data.length}`);
 	}
