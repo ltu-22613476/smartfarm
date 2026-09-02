@@ -332,7 +332,7 @@ node test-api.js         # terminal 2
 ## 10. AI use summary
 
 - **Tool:** Claude (Anthropic) via Claude Code.
-- **Used for:** first draft of `sensor-readings.json`, scaffolding the Express
+- **Used for:** first draft of `sensor-readings.json`, create boilerplate for the Express
   and React projects, writing the test scripts, debugging.
 - **Checked by hand:** the sensor file against every section 16 rule; the
   decision table against sections 10 and 15; the API responses against section
